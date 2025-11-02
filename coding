@@ -1,0 +1,16 @@
+#include<stdio.h>
+#include<stdio.h>
+main()
+{
+ int*ptr;
+ int n=5,i,;
+ ptr=(int *)calloc(x,sizeof(int));
+ for(i=0;i<x;i++)
+ {
+  scanf("%d",& ptr[i]);
+ }
+ printf("The elements of array are");
+ for(i=0;i<r;i++){
+ printf("%d",ptr[i]);
+}
+}
